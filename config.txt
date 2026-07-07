@@ -1,0 +1,17 @@
+# 是否复制生成的客户端Lua文件：0不复制，1复制
+client_copy=0
+
+# 客户端Lua复制目标目录，支持相对路径和绝对路径
+client_target=..\APR\Assets\Data\Config
+
+# 是否复制生成的服务器Lua文件：0不复制，1复制
+server_copy=0
+
+# 服务器Lua复制目标目录，支持相对路径和绝对路径
+server_target=..\Server\Config
+
+# 是否显示具体跳过了哪一列、哪一行：0不显示，1显示
+show_skip_details=0
+
+# 是否输出日志：0不输出，1输出
+output_log=0
